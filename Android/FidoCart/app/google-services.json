@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "780786327071",
+    "project_id": "fidocart-d9309",
+    "storage_bucket": "fidocart-d9309.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:780786327071:android:7092f60accdce51ff3ff2a",
+        "android_client_info": {
+          "package_name": "lk.javainstitute.fidocart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCG-g0pMBWFhh5eLZN7Qy_YGWEyLqEHPHA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light_cream"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Title: About Us -->
+        <TextView
+            android:id="@+id/tvAboutUs"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:fontFamily="@font/grand_hotel_regular"
+            android:text="About Us"
+            android:textColor="@color/black"
+            android:textSize="34sp"
+            android:textStyle="bold" />
+
+        <!-- Fidocart Logo -->
+        <ImageView
+            android:id="@+id/imgLogo"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="20dp"
+            android:contentDescription="Fidocart Logo"
+            android:src="@drawable/logo1" />
+
+        <!-- Paragraph about Fidocart -->
+        <TextView
+            android:id="@+id/tvAbout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:fontFamily="sans-serif-medium"
+            android:text="Fidocart is an innovative e-commerce platform designed to provide convenience and quality products for all. We offer a variety of products ranging from pet supplies to other household necessities. Our goal is to make shopping easier, safer, and faster for everyone."
+            android:textAlignment="center"
+            android:textColor="@color/black"
+            android:textSize="16sp" />
+
+        <!-- Contact Details (Logos for Call, WhatsApp, Facebook, Instagram, TikTok) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="20dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/imgCall"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:contentDescription="Call"
+                android:src="@drawable/ic_call" />
+
+            <ImageView
+                android:id="@+id/imgWhatsApp"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="16dp"
+                android:contentDescription="WhatsApp"
+                android:src="@drawable/ic_whatsapp" />
+
+            <ImageView
+                android:id="@+id/imgFacebook"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="16dp"
+                android:contentDescription="Facebook"
+                android:src="@drawable/ic_facebook" />
+
+            <ImageView
+                android:id="@+id/imgInstagram"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="16dp"
+                android:contentDescription="Instagram"
+                android:src="@drawable/ic_instagram" />
+
+            <ImageView
+                android:id="@+id/imgTikTok"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="16dp"
+                android:contentDescription="TikTok"
+                android:src="@drawable/ic_tiktok" />
+        </LinearLayout>
+
+        <!-- Google Map -->
+        <com.google.android.gms.maps.MapView
+            android:id="@+id/mapView"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:layout_marginTop="10dp"
+            android:contentDescription="Google Map" />
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

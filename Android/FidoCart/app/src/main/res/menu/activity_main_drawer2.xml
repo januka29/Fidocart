@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_admin_dashboard"
+            android:icon="@drawable/ic_admin_dashboard"
+            android:title="@string/admin_admin_dashboard" />
+        <item
+            android:id="@+id/nav_admin_manage_users"
+            android:icon="@drawable/ic_admin_manage_users"
+            android:title="@string/admin_manage_users" />
+        <item
+            android:id="@+id/nav_admin_manage_products"
+            android:icon="@drawable/ic_admin_product_management"
+            android:title="@string/admin_manage_products" />
+        <item
+            android:id="@+id/nav_admin_manage_orders"
+            android:icon="@drawable/ic_admin_manage_orders"
+            android:title="@string/admin_manage_orders" />
+    </group>
+</menu>

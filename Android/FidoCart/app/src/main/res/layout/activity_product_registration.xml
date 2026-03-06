@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/pr_scrollview1"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/theme_color1"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"
+            android:fontFamily="@font/grand_hotel_regular"
+            android:paddingBottom="10dp"
+            android:text="@string/productRegistration_title1"
+            android:textSize="34sp"
+            android:textStyle="bold" />
+
+        <!-- Category Dropdown -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="casual"
+            android:text="@string/productRegistration_text1"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/pr_category_spinner1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="5dp"
+            android:background="@android:drawable/editbox_background" />
+
+        <!-- Product Name -->
+        <EditText
+            android:id="@+id/pr_edittext1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="5dp"
+            android:background="@android:drawable/editbox_background"
+            android:fontFamily="casual"
+            android:hint="@string/productRegistration_text2"
+            android:inputType="textPersonName"
+            android:padding="10dp"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black"
+            android:textSize="16sp" />
+
+        <!-- Description -->
+        <EditText
+            android:id="@+id/pr_edittext2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="5dp"
+            android:background="@android:drawable/editbox_background"
+            android:fontFamily="casual"
+            android:hint="@string/productRegistration_text3"
+            android:inputType="textMultiLine"
+            android:minLines="3"
+            android:padding="10dp"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black"
+            android:textSize="16sp" />
+
+        <!-- Price -->
+        <EditText
+            android:id="@+id/pr_edittext3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="5dp"
+            android:background="@android:drawable/editbox_background"
+            android:fontFamily="casual"
+            android:hint="@string/productRegistration_text4"
+            android:inputType="numberDecimal"
+            android:padding="10dp"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black"
+            android:textSize="16sp" />
+
+        <!-- Quantity -->
+        <EditText
+            android:id="@+id/pr_edittext4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="5dp"
+            android:background="@android:drawable/editbox_background"
+            android:fontFamily="casual"
+            android:hint="@string/productRegistration_text5"
+            android:inputType="number"
+            android:padding="10dp"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black"
+            android:textSize="16sp" />
+
+        <!-- Image Picker Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="casual"
+            android:paddingTop="10dp"
+            android:text="@string/productRegistration_text6"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:padding="5dp">
+
+            <ImageView
+                android:id="@+id/pr_imageview1"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@android:color/background_light"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_add_image" />
+
+            <ImageView
+                android:id="@+id/pr_imageview2"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:layout_marginStart="8dp"
+                android:background="@android:color/background_light"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_add_image" />
+
+            <ImageView
+                android:id="@+id/pr_imageview3"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:layout_marginStart="8dp"
+                android:background="@android:color/background_light"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_add_image" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/pr_button1"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#795548"
+            android:fontFamily="casual"
+            android:text="@string/productRegistration_button1"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <!-- Register Product Button -->
+        <Button
+            android:id="@+id/pr_button2"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#4CAF50"
+            android:fontFamily="casual"
+            android:text="@string/productRegistration_button2"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</ScrollView>
